@@ -1,0 +1,253 @@
+:root {
+  --amber: #c1894b;
+  --amber-ink: #96682f;
+  --amber-tint: #f7efe2;
+}
+
+/* ---------- chart ---------- */
+.chart-card h2 { margin-bottom: 2px; }
+
+.chart-caption {
+  font-size: .84rem;
+  color: var(--ink-soft);
+  margin: 0 0 14px;
+}
+
+.chart-grid {
+  display: grid;
+  grid-template-columns: 132px minmax(0, 1fr);
+  gap: 16px;
+  align-items: center;
+}
+
+.donut-box {
+  position: relative;
+  width: 132px;
+  height: 132px;
+  flex: none;
+}
+
+.donut {
+  width: 100%;
+  height: 100%;
+  display: block;
+  transform: rotate(-90deg);
+}
+
+.donut-track {
+  fill: none;
+  stroke: #edf2ee;
+  stroke-width: 6;
+}
+
+.donut-seg {
+  fill: none;
+  stroke-width: 6;
+}
+
+.donut-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 22px;
+  pointer-events: none;
+}
+
+.donut-label {
+  font-size: .62rem;
+  color: var(--ink-soft);
+  line-height: 1.2;
+}
+
+.donut-total {
+  font-size: .82rem;
+  font-weight: 700;
+  direction: ltr;
+  unicode-bidi: isolate;
+  margin-top: 2px;
+}
+
+.legend {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  font-size: .86rem;
+}
+
+.swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  flex: none;
+}
+
+.legend-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.legend-amt {
+  color: var(--ink-soft);
+  font-size: .78rem;
+  white-space: nowrap;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.legend-pct {
+  font-weight: 600;
+  font-size: .8rem;
+  min-width: 34px;
+  text-align: left;
+  flex: none;
+}
+
+.chart-empty {
+  text-align: center;
+  color: var(--ink-soft);
+  font-size: .9rem;
+  margin: 0;
+  padding: 14px 4px;
+}
+
+/* ---------- goals ---------- */
+.goal-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.goal-row { min-width: 0; }
+
+.goal-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.goal-name {
+  font-size: .92rem;
+  font-weight: 600;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.goal-amt {
+  font-size: .78rem;
+  color: var(--ink-soft);
+  white-space: nowrap;
+  direction: ltr;
+  unicode-bidi: isolate;
+  flex: none;
+}
+
+.bar {
+  height: 9px;
+  border-radius: 999px;
+  background: #edf2ee;
+  overflow: hidden;
+}
+
+.bar-fill {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--green);
+  transition: width .25s ease;
+}
+
+.bar-fill.is-over { background: var(--amber); }
+.bar-fill.is-muted { background: #b9c9c0; }
+
+.goal-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: .76rem;
+  color: var(--ink-soft);
+  margin-top: 5px;
+}
+
+.goal-meta .strong { color: var(--green-dark); font-weight: 600; }
+.goal-meta .is-over { color: var(--amber-ink); font-weight: 600; }
+
+.goals-edit {
+  margin-top: 16px;
+  border-top: 1px solid var(--line);
+  padding-top: 8px;
+}
+
+.goal-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.goal-input-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: .9rem;
+  min-width: 0;
+}
+
+.goal-input-row > span:first-child {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.goal-input-wrap {
+  position: relative;
+  width: 132px;
+  flex: none;
+}
+
+.goal-input-wrap input {
+  min-height: 44px;
+  padding: 10px 10px 10px 30px;
+  font-size: .95rem;
+  text-align: left;
+  direction: ltr;
+}
+
+.goal-input-wrap .cur-tag {
+  left: 10px;
+  font-size: .85rem;
+}
+
+@media (max-width: 420px) {
+  .chart-grid {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 14px;
+  }
+  .legend { width: 100%; }
+}
