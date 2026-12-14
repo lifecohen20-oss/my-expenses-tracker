@@ -31,7 +31,7 @@ button{cursor:pointer;font-family:inherit}
 .summary{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px}
 .sum-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 10px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:3px;min-width:0}
 .sum-label{font-size:.78rem;color:var(--ink-soft)}
-.sum-value{font-size:1.02rem;font-weight:700;letter-spacing:-.3px;overflow-wrap:anywhere}
+.sum-value{font-size:1.02rem;font-weight:700;letter-spacing:-.3px;overflow-wrap:anywhere;direction:ltr;unicode-bidi:isolate;text-align:right}
 .sum-card.income .sum-value{color:var(--green-dark)}
 .sum-card.expense .sum-value{color:var(--red)}
 .sum-card.balance{background:var(--green-tint);border-color:#d3e6da}
@@ -47,7 +47,7 @@ button{cursor:pointer;font-family:inherit}
 .item-main{min-width:0;flex:1}
 .item-title{font-weight:600;font-size:.98rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .item-meta{font-size:.8rem;color:var(--ink-soft);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.item-amount{font-weight:700;font-size:.98rem;white-space:nowrap;font-variant-numeric:tabular-nums}
+.item-amount{font-weight:700;font-size:.98rem;white-space:nowrap;font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate}
 .item-amount.income{color:var(--green-dark)}
 .item-amount.expense{color:var(--red)}
 .item-actions{display:flex;gap:4px;flex:none}
